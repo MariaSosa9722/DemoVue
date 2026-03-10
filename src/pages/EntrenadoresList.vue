@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { ref, onMounted } from "vue"
-import { entrenadoresService, type EntrenadorDTO } from "../services"
+import { entrenadoresService, type EntrenadorDTO } from "../services/entrenadorServices"
 
 const entrenadores = ref<EntrenadorDTO[]>([])
 const loading = ref(false)
