@@ -11,6 +11,7 @@ async function cargarEntrenadores() {
   try {
     loading.value = true
     entrenadores.value = await entrenadoresService.getAll()
+    console.log(entrenadores.value) 
   } catch (err) {
     error.value = "Error al cargar entrenadores"
   } finally {
